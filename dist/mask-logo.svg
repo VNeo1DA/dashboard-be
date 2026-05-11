@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32px" height="32px" viewBox="0 0 32 32" version="1.1">
+<g id="surface1">
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 6 14.610352 L 6 10.236328 C 6 9.477539 6.427734 8.786133 7.104492 8.446289 L 11.106445 6.448242 C 11.668945 6.166992 12.331055 6.166992 12.893555 6.448242 L 16.895508 8.446289 C 17.572266 8.786133 18 9.477539 18 10.236328 L 18 14.610352 C 18 16.567383 16.584961 18.234375 14.657227 18.556641 L 12.65625 18.890625 C 12.222656 18.963867 11.777344 18.963867 11.34375 18.890625 L 9.342773 18.556641 C 7.415039 18.234375 6 16.567383 6 14.610352 Z M 6 14.610352 " transform="matrix(1.333333,0,0,1.333333,0,0)"/>
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 6 9 C 4.523437 8.507812 3 9.606445 3 11.162109 L 3 11.607422 C 3 12.477539 3.433594 13.289062 4.157227 13.772461 L 6 15 " transform="matrix(1.333333,0,0,1.333333,0,0)"/>
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 18 9 C 19.476562 8.507812 21 9.606445 21 11.162109 L 21 11.607422 C 21 12.477539 20.566406 13.289062 19.842773 13.772461 L 18 15 " transform="matrix(1.333333,0,0,1.333333,0,0)"/>
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 9 12 L 11.367187 11.211914 C 11.777344 11.074219 12.222656 11.074219 12.632812 11.211914 L 15 12 " transform="matrix(1.333333,0,0,1.333333,0,0)"/>
+<path style="fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke:rgb(0%,0%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 9.999023 15 L 11.513672 14.62207 C 11.833008 14.542969 12.166992 14.542969 12.486328 14.62207 L 14.000977 15 " transform="matrix(1.333333,0,0,1.333333,0,0)"/>
+</g>
+</svg>
